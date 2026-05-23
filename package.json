@@ -1,0 +1,20 @@
+{
+  "name": "faber_studio_backend",
+  "version": "1.0.0",
+  "description": "A self hoseted web IDE.",
+  "homepage": "https://github.com/PulkitShrivastav/faber_studio_backend#readme",
+  "bugs": {
+    "url": "https://github.com/PulkitShrivastav/faber_studio_backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PulkitShrivastav/faber_studio_backend.git"
+  },
+  "license": "ISC",
+  "author": "Mech E and Techy",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
